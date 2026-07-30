@@ -1,0 +1,9 @@
+bounding_box 13 8
+critical_path g2.p1 g2.p2 g3.p1 g3.p3 g4.p1 g4.p2 g5.p1 g5.p2
+critical_path_delay 40
+g1 0 2
+g2 5 5
+g3 4 0
+g4 8 5
+g5 8 2
+g6 8 0
